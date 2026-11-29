@@ -1,16 +1,14 @@
 [project]
-name = "langchain-course"
+name = "search-agent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "black>=26.10.1",
-    "dotenv>=0.9.9",
-    "isort>=9.0.2",
     "langchain>=1.5.2",
-    "langchain-google-genai>=4.5.3",
     "langchain-ollama>=1.2.0",
     "langchain-openai>=1.8.5",
+    "langchain-tavily>=0.2.18",
     "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
 ]

@@ -13,17 +13,6 @@
             "justMyCode": true
         },
         {
-            "name": "Python: search_agent",
-            "type": "debugpy",
-            "request": "launch",
-            "program": "${workspaceFolder}/search_agent/main.py",
-            "cwd": "${workspaceFolder}/search_agent",
-            "python": "${workspaceFolder}/search_agent/.venv/bin/python",
-            "envFile": "${workspaceFolder}/.env",
-            "console": "integratedTerminal",
-            "justMyCode": true
-        },
-        {
             "name": "Python: Current File",
             "type": "debugpy",
             "request": "launch",
