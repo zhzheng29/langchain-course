@@ -7,6 +7,18 @@
             "request": "launch",
             "program": "${workspaceFolder}/main.py",
             "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: search_agent",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/search_agent/main.py",
+            "cwd": "${workspaceFolder}/search_agent",
+            "python": "${workspaceFolder}/search_agent/.venv/bin/python",
             "envFile": "${workspaceFolder}/.env",
             "console": "integratedTerminal",
             "justMyCode": true
@@ -16,7 +28,8 @@
             "type": "debugpy",
             "request": "launch",
             "program": "${file}",
-            "cwd": "${workspaceFolder}",
+            "cwd": "${fileDirname}",
+            "python": "${fileDirname}/.venv/bin/python",
             "envFile": "${workspaceFolder}/.env",
             "console": "integratedTerminal"
         }
