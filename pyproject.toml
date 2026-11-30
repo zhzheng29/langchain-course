@@ -1,5 +1,5 @@
 [project]
-name = "search-agent"
+name = "agents-under-the-hood"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
