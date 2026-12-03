@@ -65,12 +65,12 @@ def run_agent(question: str):
         HumanMessage(content=question),
     ]
 
-    for iteration in range(1, MAX_ITERATIONS + 1):
+    for iteration in range(1, MAX_ITERATIONS + 1): # start of the ReAct loop
         print(f"\n--- Iteration {iteration} ---")
 
         ai_message = llm_with_tools.invoke(messages) # This is the thought process of the agent, it may call tools and return a response
         
-        toll_calls = ai_message.tool_calls
+        toll_calls = ai_message.tool_calls # This is a list of tool calls the agent wants to make, if any
 
         # if no tool calls were made, the agent is done and we can return the final answer
         if not toll_calls:
