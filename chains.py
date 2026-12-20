@@ -21,7 +21,8 @@ Building blocks used by both:
     - parser / parser_pydantic -> read the model's structured reply
 
 The reply structures (AnswerQuestion, ReviseAnswer) are defined in schemas.py.
-Other files (main.py) will import first_responder and revisor from here.
+main.py imports first_responder and revisor from here and runs them as the
+"draft" and "revise" nodes of the LangGraph graph.
 """
 
 # datetime: Python's built-in module for dates and times. Used below to put
@@ -166,8 +167,9 @@ revise_instructions = """Revise your previous answer using the new information.
 #   - tools=[ReviseAnswer], tool_choice="ReviseAnswer": forces the reply into
 #       the ReviseAnswer structure (answer + reflection + search_queries +
 #       references).
-# In the Reflexion loop, its {messages} will contain the question, the
-# previous draft, and the search results, so it can improve the answer.
+# Used by revise_node in main.py. There, its {messages} contains the whole
+# history: the question, the previous draft(s), and the search results, so
+# it can improve the answer.
 # Returns (when invoked): an AIMessage with a ReviseAnswer tool call.
 revisor = actor_prompt_template.partial(
     first_instruction=revise_instructions
