@@ -11,5 +11,10 @@ def generate(state: GraphState) -> Dict[str, Any]:
     # Send only the text: the metadata is large and of no use to the model.
     context = "\n\n".join(doc.page_content for doc in documents)
     generation = generation_chain.invoke({"context": context, "question": question})
-    return {"documents": documents, "question": question, "generation":generation}
+    return {
+        "documents": documents,
+        "question": question,
+        "generation": generation,
+        "attempts": state.get("attempts", 0) + 1,
+    }
 

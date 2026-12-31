@@ -12,6 +12,7 @@ class GraphState(TypedDict):
         generation: LLM generation
         web_search: whether to add search
         documents: list of documents
+        attempts: number of answers generated so far
 
     """
 
@@ -19,4 +20,5 @@ class GraphState(TypedDict):
     generation: str
     web_search: bool
     documents: List[Document]
+    attempts: int
     
