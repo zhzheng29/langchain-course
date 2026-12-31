@@ -7,13 +7,16 @@ from graph.chains.hallucination_grader import (
     hallucination_grader,
 )
 from graph.chains.retrieval_grader import GradeDocuments, retrieval_grader
+from graph.chains.router import RouteQuery, question_router
 
 __all__ = [
     "GradeAnswer",
     "GradeDocuments",
     "GradeHallucinations",
+    "RouteQuery",
     "answer_grader",
     "generation_chain",
     "hallucination_grader",
+    "question_router",
     "retrieval_grader",
 ]
